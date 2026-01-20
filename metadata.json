@@ -1,0 +1,5 @@
+{
+  "name": "极简图片批量去水印",
+  "description": "纯本地 Canvas 处理，批量裁剪图片底部水印，不调用任何 API。",
+  "requestFramePermissions": []
+}
